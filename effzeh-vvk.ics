@@ -31,4 +31,52 @@ DESCRIPTION:Morgen Vorverkauf RB Leipzig\, 9:30 Pre-Warteraum
 TRIGGER;VALUE=DATE-TIME:20261116T190000Z
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+UID:fc-vvk-mg-12194425@fc-vvk-feed
+DTSTAMP:20261201T082500Z
+DTSTART:20261201T082500Z
+DTEND:20261201T090000Z
+SUMMARY:effzeh VVK: Freiburg – Pre-Warteraum ab 9:30
+DESCRIPTION:Heimspiel gegen SC Freiburg\, 09.01.2027 15:30 Uhr (Bundesliga)
+ .\n\n1. Zwischen 9:30 und 10:00 den Ticketshop öffnen\, FC-Mail-Adresse e
+ ingeben\n2. Sechsstelliger Code kommt per Mail von no-reply@ticket-onlines
+ hop.com (ggf. Spam)\n3. Code eingeben → in der Warteschlange\n4. Um 10:0
+ 0 wird die Reihenfolge ausgelost\, dann einloggen und buchen (max. 2 Karte
+ n)\n\nhttps://www.ticket-onlineshop.com/ols/fckoeln/de/maenner
+URL:https://www.ticket-onlineshop.com/ols/fckoeln/de/maenner
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pre-Warteraum öffnet 9:30 – Freiburg
+TRIGGER:PT0S
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen Vorverkauf Freiburg\, 9:30 Pre-Warteraum
+TRIGGER;VALUE=DATE-TIME:20261130T190000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fc-vvk-mg-12194548@fc-vvk-feed
+DTSTAMP:20261208T082500Z
+DTSTART:20261208T082500Z
+DTEND:20261208T090000Z
+SUMMARY:effzeh VVK: Dortmund – Pre-Warteraum ab 9:30
+DESCRIPTION:Heimspiel gegen Borussia Dortmund\, 12.01.2027 20:30 Uhr (Bunde
+ sliga).\n\n1. Zwischen 9:30 und 10:00 den Ticketshop öffnen\, FC-Mail-Adr
+ esse eingeben\n2. Sechsstelliger Code kommt per Mail von no-reply@ticket-o
+ nlineshop.com (ggf. Spam)\n3. Code eingeben → in der Warteschlange\n4. U
+ m 10:00 wird die Reihenfolge ausgelost\, dann einloggen und buchen (max. 2
+  Karten)\n\nhttps://www.ticket-onlineshop.com/ols/fckoeln/de/maenner
+URL:https://www.ticket-onlineshop.com/ols/fckoeln/de/maenner
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pre-Warteraum öffnet 9:30 – Dortmund
+TRIGGER:PT0S
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen Vorverkauf Dortmund\, 9:30 Pre-Warteraum
+TRIGGER;VALUE=DATE-TIME:20261207T190000Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR
