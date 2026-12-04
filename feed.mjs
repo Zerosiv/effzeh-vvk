@@ -15,7 +15,12 @@ export function decode(html) {
   const vals = [], promises = {};
   for (const line of text.split('\n').filter(Boolean)) {
     const p = line.match(/^P(\d+):([\s\S]*)$/);
-    if (p) { promises[p[1]] = vals.length; vals.push(...JSON.parse(p[2])); }
+    if (p) {
+      const v = JSON.parse(p[2]);
+      // "P16103:-5": Promise löst direkt zu einem Sonderwert auf (z.B. undefined), statt zu einem Datenblock
+      if (typeof v === 'number') promises[p[1]] = v;
+      else { promises[p[1]] = vals.length; vals.push(...v); }
+    }
     else vals.push(...JSON.parse(line));
   }
   if (!vals.length) throw new Error('Kein Datenblock in der Seite gefunden – Seitenaufbau geändert?');
@@ -129,6 +134,9 @@ export async function findPokal(season, id) {
 
 async function main() {
   const ticketing = await get('/service/stadionerlebnis/ticketing');
+  // fc.de liefert seit 12/2026 statt competition.name nur noch shortName (BL, DFBP; Frauen-Spiele: null)
+  const SHORT = { BL: 'Bundesliga', DFBP: 'DFB-Pokal' };
+  for (const o of collect(ticketing, o => o.competition && !o.competition.name && o.competition.shortName)) o.competition.name = SHORT[o.competition.shortName] ?? o.competition.shortName;
   const infos = [...new Map(collect(ticketing, o => o.id && o.infoText?.json && o.competition?.name && !/Frauen/i.test(o.competition.name)).map(o => [o.id, o])).values()];
   if (!infos.length) throw new Error('Keine Männer-Spiele mit Verkaufsinfo auf der Ticketing-Seite – Seitenaufbau geändert?');
   const menUrl = collect(ticketing, o => typeof o.menMatchUrl === 'string')[0]?.menMatchUrl;

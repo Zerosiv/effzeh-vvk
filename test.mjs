@@ -26,6 +26,9 @@ assert.equal(berlinToUtc(2026, 11, 3, 9, 25).toISOString(), '2026-11-03T08:25:00
 const payload = '[{"_1":2,"_3":4},"name","Köln","later",["P",5]]\nP5:[{"_1":6},"Elversberg"]\n';
 const html = `<script>streamController.enqueue(${JSON.stringify(payload)})</script>`;
 assert.deepEqual(decode(html), { name: 'Köln', later: { name: 'Elversberg' } });
+// P-Zeile mit Sonderwert statt Datenblock (fc.de seit 03.12.2026: "P16103:-5")
+const special = '[{"_1":2,"_3":4},"name","Köln","later",["P",5]]\nP5:-5\n';
+assert.deepEqual(decode(`<script>streamController.enqueue(${JSON.stringify(special)})</script>`), { name: 'Köln', later: null });
 
 const long = 'DESCRIPTION:' + 'Ü'.repeat(100);
 for (const l of fold(long).split('\r\n')) assert.ok(Buffer.byteLength(l) <= 75);
