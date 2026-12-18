@@ -13,13 +13,12 @@ DTSTAMP:20261222T082500Z
 DTSTART:20261222T082500Z
 DTEND:20261222T090000Z
 SUMMARY:effzeh VVK: Stuttgart – Pre-Warteraum ab 9:30
-DESCRIPTION:Heimspiel gegen VfB Stuttgart\, 30.01.2027 (Anstoß noch offen)
-  (Bundesliga).\n\n1. Zwischen 9:30 und 10:00 den Ticketshop öffnen\, FC-M
- ail-Adresse eingeben\n2. Sechsstelliger Code kommt per Mail von no-reply@t
- icket-onlineshop.com (ggf. Spam)\n3. Code eingeben → in der Warteschlang
- e\n4. Um 10:00 wird die Reihenfolge ausgelost\, dann einloggen und buchen 
- (max. 2 Karten)\n\nhttps://www.ticket-onlineshop.com/ols/fckoeln/de/maenne
- r
+DESCRIPTION:Heimspiel gegen VfB Stuttgart\, 31.01.2027 19:30 Uhr (Bundeslig
+ a).\n\n1. Zwischen 9:30 und 10:00 den Ticketshop öffnen\, FC-Mail-Adresse
+  eingeben\n2. Sechsstelliger Code kommt per Mail von no-reply@ticket-onlin
+ eshop.com (ggf. Spam)\n3. Code eingeben → in der Warteschlange\n4. Um 10
+ :00 wird die Reihenfolge ausgelost\, dann einloggen und buchen (max. 2 Kar
+ ten)\n\nhttps://www.ticket-onlineshop.com/ols/fckoeln/de/maenner
 URL:https://www.ticket-onlineshop.com/ols/fckoeln/de/maenner
 BEGIN:VALARM
 ACTION:DISPLAY
